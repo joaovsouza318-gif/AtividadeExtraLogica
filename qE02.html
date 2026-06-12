@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="questions.css">
+</head>
+
+<body>
+    <div id="div-form">
+        <h2>2. Escreva um algoritmo que valide o acesso de um usuário
+            fornecendo um código de acesso e uma senha. O código de
+            acesso: ABCD1234 E A senha válida é o número 1234. Devem
+            exibir o texto: ACESSO PERMITIDO caso a senha seja
+            válida ou o texto: ACESSO NEGADO caso a senha seja
+            inválida.</h2>
+
+        <form id="login">
+            <label for="acessC">Digite o Código de Acesso</label>
+            <input type="text" name="acessC" id="acessC">
+            
+            <label for="senha">Digite a Senha</label>
+            <input type="password" name="senha" id="senha">
+
+            <div id="buttons">
+                <button type="submit"> Confirmar</button>
+                <button type="reset"> Limpar</button>
+            </div>
+
+            <div id="div-validado"></div>
+        </form>
+    </div>
+    <script src="qE02.js"></script>
+</body>
+
+</html>
